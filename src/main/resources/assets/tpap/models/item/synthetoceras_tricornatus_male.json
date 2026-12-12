@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "tpap:item/synthetoceras_tricornatus_male_icon"
+  }
+}

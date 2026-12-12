@@ -27,23 +27,85 @@ public class ModEvents {
            Int2ObjectMap<List<VillagerTrades.ItemListing>> trades = event.getTrades();
 
            trades.get(1).add((pTrader, pRandom) -> new MerchantOffer(
-                   new ItemStack(Items.EMERALD, 1),
-                   new ItemStack(ModItems.SMALL_MOLD.get(),1),
-                   2,8,0.02f));
+                   new ItemStack(Items.EMERALD, 6),
+                   new ItemStack(ModItems.SMALL_MOLD.get(),2),
+                   5,2,0.02f));
+           trades.get(1).add((pTrader, pRandom) -> {
+                   String genus = genera.get(pRandom.nextInt(genera.size()));
+                  return new MerchantOffer(
+                   new ItemStack(Items.EMERALD, 15),
+                          new ItemStack(Items.PAPER, 2),
+                          BlueprintItem.forGenus(genus),
+                   1, 5, 0.02f);
+           });
+           trades.get(1).add((pTrader, pRandom) -> {
+               String genus = genera.get(pRandom.nextInt(genera.size()));
+               return new MerchantOffer(
+                       new ItemStack(Items.EMERALD, 20),
+                       new ItemStack(Items.PAPER, 2),
+                       BlueprintItem.forGenus(genus),
+                       1, 6, 0.02f);
+           });
 
+           trades.get(2).add((pTrader, pRandom) -> {
+               String genus = genera.get(pRandom.nextInt(genera.size()));
+               return new MerchantOffer(
+                       new ItemStack(Items.EMERALD, 25),
+                       new ItemStack(Items.PAPER, 2),
+                       BlueprintItem.forGenus(genus),
+                       1, 8, 0.02f);
+           });
            trades.get(2).add((pTrader, pRandom) -> new MerchantOffer(
-                   new ItemStack(Items.EMERALD, 7),
-                   new ItemStack(ModItems.HUGE_MOLD.get(),1),
-                   5,12,0.02f));
+                   new ItemStack(Items.EMERALD, 8),
+                   new ItemStack(ModItems.POLE.get(),4),
+                   10,2,0.02f));
+           trades.get(2).add((pTrader, pRandom) -> new MerchantOffer(
+                   new ItemStack(Items.EMERALD, 8),
+                   new ItemStack(ModItems.MEDIUM_MOLD.get(),1),
+                   5,2,0.02f));
 
            trades.get(3).add((pTrader, pRandom) -> {
                String genus = genera.get(pRandom.nextInt(genera.size()));
                return new MerchantOffer(
-                       new ItemStack(Items.EMERALD, 20),
+                       new ItemStack(Items.EMERALD, 30),
+                       new ItemStack(Items.PAPER, 2),
                        BlueprintItem.forGenus(genus),
-                       3, 8, 0.02f);
+                       1, 10, 0.02f);
+           });
+           trades.get(3).add((pTrader, pRandom) -> {
+               String genus = genera.get(pRandom.nextInt(genera.size()));
+               return new MerchantOffer(
+                       new ItemStack(Items.EMERALD, 35),
+                       new ItemStack(Items.PAPER, 2),
+                       BlueprintItem.forGenus(genus),
+                       1, 15, 0.02f);
            });
 
+           trades.get(4).add((pTrader, pRandom) -> {
+               String genus = genera.get(pRandom.nextInt(genera.size()));
+               return new MerchantOffer(
+                       new ItemStack(Items.EMERALD, 35),
+                       new ItemStack(Items.PAPER, 2),
+                       BlueprintItem.forGenus(genus),
+                       1, 20, 0.02f);
+           });
+           trades.get(4).add((pTrader, pRandom) -> new MerchantOffer(
+                   new ItemStack(Items.EMERALD, 20),
+                   new ItemStack(ModItems.LARGE_MOLD.get(),1),
+                   3,10,0.02f));
+
+           trades.get(5).add((pTrader, pRandom) -> {
+               String genus = genera.get(pRandom.nextInt(genera.size()));
+               return new MerchantOffer(
+                       new ItemStack(Items.EMERALD, 35),
+                       new ItemStack(Items.PAPER, 2),
+                       BlueprintItem.forGenus(genus),
+                       1, 20, 0.02f);
+           });
+           trades.get(5).add((pTrader, pRandom) -> new MerchantOffer(
+                   new ItemStack(Items.EMERALD, 30),
+                   new ItemStack(ModItems.HUGE_MOLD.get(),1),
+                   3,25,0.02f));
         }
 
 

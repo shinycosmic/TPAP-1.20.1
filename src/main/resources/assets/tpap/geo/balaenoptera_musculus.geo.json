@@ -4,8 +4,8 @@
 		{
 			"description": {
 				"identifier": "geometry.unknown",
-				"texture_width": 1024,
-				"texture_height": 1024,
+				"texture_width": 850,
+				"texture_height": 850,
 				"visible_bounds_width": 34,
 				"visible_bounds_height": 5.5,
 				"visible_bounds_offset": [0, 2.25, 0]
@@ -581,7 +581,7 @@
 					"pivot": [0, 0, -134.75]
 				},
 				{
-					"name": "poles0",
+					"name": "pole1",
 					"parent": "poles",
 					"pivot": [0, -1.575, -134.45],
 					"cubes": [
@@ -589,7 +589,7 @@
 					]
 				},
 				{
-					"name": "poles1",
+					"name": "pole2",
 					"parent": "poles",
 					"pivot": [0, -1.575, 174.55],
 					"cubes": [

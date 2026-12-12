@@ -75,8 +75,8 @@ public class ModBlocks {
     public static final RegistryObject<StatueBlock> ALLODESMUS_DEMEREI = registerStatue("allodesmus_demerei", "allodesmus", 7, true, MoldSize.MEDIUM);
     public static final RegistryObject<StatueBlock> GIRAFFA_JUMAE = registerStatue("giraffa_jumae", "giraffa", 5, true, MoldSize.LARGE);
     public static final RegistryObject<StatueBlock> CERVALCES_SCOTTI = registerStatue("cervalces_scotti", "cervalces", 6, true, MoldSize.MEDIUM);
-    public static final RegistryObject<StatueBlock> INOSTRANCEVIA_ALEXANDRI = registerStatue("inostrancevia_alexandri", "inostrancevia", 6, true, MoldSize.MEDIUM);
-    public static final RegistryObject<StatueBlock> MEGANEURA_MONYI = registerStatue("meganeura_monyi", "meganeura", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> INOSTRANCEVIA_ALEXANDRI = registerStatue("inostrancevia_alexandri", "inostrancevia", 8, true, MoldSize.MEDIUM);
+    public static final RegistryObject<StatueBlock> MEGANEURA_MONYI = registerStatue("meganeura_monyi", "meganeura", 7, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> ALIERASAURUS_RONCHII = registerStatue("alierasaurus_ronchii", "alierasaurus", 6, true, MoldSize.LARGE);
     public static final RegistryObject<StatueBlock> PHOLIDERPETON_ATTHEYI = registerStatue("pholiderpeton_attheyi", "pholiderpeton", 8, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> TULLIMONSTRUM_GREGARIUM = registerStatue("tullimonstrum_gregarium", "tullimonstrum", 5, true, MoldSize.SMALL);
@@ -98,7 +98,7 @@ public class ModBlocks {
     public static final RegistryObject<StatueBlock> CONCAVENATOR_CORCOVATUS = registerStatue("concavenator_corcovatus", "concavenator", 24, true, MoldSize.MEDIUM);
     public static final RegistryObject<StatueBlock> JONKERIA_TRUCULENTA = registerStatue("jonkeria_truculenta", "jonkeria", 9, true, MoldSize.LARGE);
     public static final RegistryObject<StatueBlock> BALAENOPTERA_MUSCULUS = registerStatue("balaenoptera_musculus", "balaenoptera", 26, true, MoldSize.HUGE);
-    public static final RegistryObject<StatueBlock> VIVAXOSAURUS_TRAUTSCHOLDI = registerStatue("vivaxosaurus_trautscholdi", "vivaxosaurus_", 10, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> VIVAXOSAURUS_TRAUTSCHOLDI = registerStatue("vivaxosaurus_trautscholdi", "vivaxosaurus", 10, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> CORVUS_CORAX = registerStatue("corvus_corax", "corvus", 14, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> ARCTODUS_SIMUS = registerStatue("arctodus_simus", "arctodus", 9, true, MoldSize.MEDIUM);
     public static final RegistryObject<StatueBlock> BEELZEBUFO_AMPINGA = registerStatue("beelzebufo_ampinga", "beelzebufo", 9, true, MoldSize.SMALL);
@@ -115,6 +115,32 @@ public class ModBlocks {
     public static final RegistryObject<StatueBlock> MAIP_MACROTHORAX = registerStatue("maip_macrothorax", "maip", 21, true, MoldSize.LARGE);
     public static final RegistryObject<StatueBlock> SHRINGASAURUS_INDICUS_FEMALE = registerStatue("shringasaurus_indicus_female", "shringasaurus", 11, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> SHRINGASAURUS_INDICUS_MALE = registerStatue("shringasaurus_indicus_male", "shringasaurus", 11, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> TATARSTANICHTHYS_BANNIKOVI = registerStatue("tatarstanichthys_bannikovi", "tatarstanichthys", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MACLURINA_CUNEATA = registerStatue("maclurina_cuneata", "maclurina", 5, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> CLADOCYCLUS_GARDNERI = registerStatue("cladocyclus_gardneri", "cladocyclus", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> PLECTRONOCERAS_CAMBRIA = registerStatue("plectronoceras_cambria", "plectronoceras", 15, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> ONCORHYNCHUS_RASTROSUS = registerStatue("oncorhynchus_rastrosus", "oncorhynchus", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> THRINAXODON_LIORHINUS = registerStatue("thrinaxodon_liorhinus", "thrinaxodon", 4, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> QUAESTIO_SIMPSONORUM = registerStatue("quaestio_simpsonorum", "quaestio", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> SYNTHETOCERAS_TRICORNATUS_MALE = registerStatue("synthetoceras_tricornatus_male", "synthetoceras", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> SYNTHETOCERAS_TRICORNATUS_FEMALE = registerStatue("synthetoceras_tricornatus_female", "synthetoceras", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> TERATORNIS_MARRIAMI = registerStatue("teratornis_merriami", "teratornis", 13, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> OTAVIA_ANTIQUA = registerStatue("otavia_antiqua", "otavia", 7, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> LYTOSPIRA_GERULUS = registerStatue("lytospira_gerulus", "lytospira", 10, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MOBULAVERMIS_ADUSTUS = registerStatue("mobulavermis_adustus", "mobulavermis", 11, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> AMPYX_PRISCUS = registerStatue("ampyx_priscus", "ampyx", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> DICTYONEMA_RETIFRORME = registerStatue("dictyonema_retiforme", "dictyonema", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> HALLUCIGENIA_SPARSA = registerStatue("hallucigenia_sparsa", "hallucigenia", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MESOSAURUS_TENUIDENS = registerStatue("mesosaurus_tenuidens", "mesosaurus", 11, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> KIMBERELLA_QUADRATA = registerStatue("kimberella_quadrata", "kimberella", 7, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> PLATYGONUS_COMPRESSUS = registerStatue("platygonus_compressus", "platygonus", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_PURPLE = registerStatue("mimetaster_hexagonalis_purple", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_BLUE = registerStatue("mimetaster_hexagonalis_blue", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_YELLOW = registerStatue("mimetaster_hexagonalis_yellow", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_WHITE = registerStatue("mimetaster_hexagonalis_white", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_TAN = registerStatue("mimetaster_hexagonalis_tan", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MIMETASTER_HEXAGONALIS_PINK = registerStatue("mimetaster_hexagonalis_pink", "mimetaster", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> TUDITANUS_PUNCTULATUS = registerStatue("tuditanus_punctulatus", "tuditanus", 5, true, MoldSize.SMALL);
 
 
     public static final RegistryObject<SculptorsStationBlock> SCULPTORS_STATION = BLOCKS.register("sculptors_station",

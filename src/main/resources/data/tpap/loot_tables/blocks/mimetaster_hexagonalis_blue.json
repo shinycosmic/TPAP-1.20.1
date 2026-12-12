@@ -4,7 +4,7 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "tpap:proteles_cristatus" }
+        { "type": "minecraft:item", "name": "tpap:mimetaster_hexagonalis_blue" }
       ],
       "conditions": [
         { "condition": "minecraft:survives_explosion" }

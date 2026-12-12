@@ -98,12 +98,12 @@
 				},
 				"leftEye": {
 					"rotation": {
-						"vector": [0, -359, 0]
+						"vector": [0, -538, 0]
 					}
 				},
 				"rightEye": {
 					"rotation": {
-						"vector": [0, 359, 0]
+						"vector": [0, 538, 0]
 					}
 				},
 				"poles": {
@@ -121,12 +121,12 @@
 			"bones": {
 				"jaw": {
 					"rotation": {
-						"vector": [25, 0, 0]
+						"vector": [7, 0, 0]
 					}
 				},
 				"throat2": {
 					"rotation": {
-						"vector": [-7.5, 0, 0]
+						"vector": [-0.5, 0, 0]
 					}
 				},
 				"bodyFront": {
@@ -189,6 +189,16 @@
 					},
 					"scale": {
 						"vector": [1, 1.77, 1]
+					}
+				},
+				"leftEye": {
+					"rotation": {
+						"vector": [0, -5, 0]
+					}
+				},
+				"rightEye": {
+					"rotation": {
+						"vector": [0, 5, 0]
 					}
 				}
 			}
@@ -289,6 +299,16 @@
 					},
 					"scale": {
 						"vector": [1, 1.25, 1]
+					}
+				},
+				"leftEye": {
+					"rotation": {
+						"vector": [0, -176, 0]
+					}
+				},
+				"rightEye": {
+					"rotation": {
+						"vector": [0, 176, 0]
 					}
 				}
 			}
