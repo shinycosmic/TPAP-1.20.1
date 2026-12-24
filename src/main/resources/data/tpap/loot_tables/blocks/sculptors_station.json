@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "tpap:sculptors_station",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "part": "workbench"
+              }
+            }
+          ],
+          "name": "tpap:sculptors_station"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "tpap:sculptors_station"
+}

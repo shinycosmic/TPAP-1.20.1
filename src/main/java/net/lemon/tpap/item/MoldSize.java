@@ -11,7 +11,8 @@ public enum MoldSize {
     SMALL(ModItems.SMALL_MOLD, "small"),
     MEDIUM(ModItems.MEDIUM_MOLD, "medium"),
     LARGE(ModItems.LARGE_MOLD, "large"),
-    HUGE(ModItems.HUGE_MOLD, "huge");
+    HUGE(ModItems.HUGE_MOLD, "huge"),
+    PLANE(ModItems.PLANE_MOLD, "plane");
 
     private final Supplier<Item> moldItem;
     private final String name;
