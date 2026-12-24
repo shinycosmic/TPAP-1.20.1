@@ -1,0 +1,238 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"pose0": {
+			"loop": true,
+			"bones": {
+				"base": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				},
+				"base2": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"base3": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				}
+			}
+		},
+		"pose1": {
+			"loop": true,
+			"bones": {
+				"base": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				},
+				"base2": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				},
+				"base3": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				}
+			}
+		},
+		"pose2": {
+			"loop": true,
+			"bones": {
+				"base": {
+					"rotation": {
+						"vector": [-0.5, -22.5, 0]
+					},
+					"position": {
+						"vector": [3.45395, 0.80003, -5.31122]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				},
+				"base2": {
+					"rotation": {
+						"vector": [1.5613, 31.9659, 2.9472]
+					},
+					"position": {
+						"vector": [0, 0.85, 6]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				},
+				"base3": {
+					"rotation": {
+						"vector": [-2.7553, 32.8978, -5.0637]
+					},
+					"position": {
+						"vector": [10.85059, 0.62562, 3.73932]
+					},
+					"scale": {
+						"vector": [0.36, 0.36, 0.36]
+					}
+				}
+			}
+		},
+		"pose3": {
+			"loop": true,
+			"bones": {
+				"base": {
+					"rotation": {
+						"vector": [0, 27.5, 0]
+					},
+					"position": {
+						"vector": [-2.21998, 0.85, 3.16059]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				},
+				"base2": {
+					"rotation": {
+						"vector": [0, 55, 0]
+					},
+					"position": {
+						"vector": [-10.18513, 0.85, -1.49235]
+					},
+					"scale": {
+						"vector": [0.4, 0.4, 0.4]
+					}
+				},
+				"base3": {
+					"rotation": {
+						"vector": [0, -6, 0]
+					},
+					"position": {
+						"vector": [8.10861, 0.85, 0.82298]
+					},
+					"scale": {
+						"vector": [0.36, 0.36, 0.36]
+					}
+				}
+			}
+		},
+		"pose4": {
+			"loop": true,
+			"bones": {
+				"base": {
+					"rotation": {
+						"vector": [0, 67.5, 0]
+					},
+					"position": {
+						"vector": [1.7821, 0.45, 6.15013]
+					},
+					"scale": {
+						"vector": [0.4, 0.4, 0.4]
+					}
+				},
+				"base2": {
+					"rotation": {
+						"vector": [0.6368, 19.9902, 1.8622]
+					},
+					"position": {
+						"vector": [-0.00215, 0.77503, 5.00078]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				},
+				"base3": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				}
+			}
+		},
+		"pose5": {
+			"loop": true,
+			"bones": {
+				"base": {
+					"rotation": {
+						"vector": [0, 32, 0]
+					},
+					"position": {
+						"vector": [5.4, 0.85, 4.3]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				},
+				"base2": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"base3": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				}
+			}
+		},
+		"pose6": {
+			"loop": true,
+			"bones": {
+				"base": {
+					"rotation": {
+						"vector": [1.1459, 15.96, 4.1606]
+					},
+					"position": {
+						"vector": [-1.35177, 0.85, -0.08903]
+					},
+					"scale": {
+						"vector": [0.43, 0.43, 0.43]
+					}
+				},
+				"base2": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"base3": {
+					"position": {
+						"vector": [0, 0.85, 0]
+					},
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}
