@@ -4,7 +4,7 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "tpap:odocoileus_virginianus_female " }
+        { "type": "minecraft:item", "name": "tpap:tribrachidium_heraldicum" }
       ],
       "conditions": [
         { "condition": "minecraft:survives_explosion" }

@@ -208,6 +208,25 @@ public class ModBlocks {
     public static final RegistryObject<StatueBlock> DIKELOKEPHALINA_BRENCHLEYI = registerStatue("dikelokephalina_brenchleyi", "dikelokephalina", 5, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> PSEUDOONEOTODUS_BECKMANNI = registerStatue("pseudooneotodus_beckmanni", "pseudooneotodus", 6, true, MoldSize.SMALL);
     public static final RegistryObject<StatueBlock> PROCONODONTUS_MUELLERI = registerStatue("proconodontus_muelleri", "proconodontus", 5, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> ELLESMEROCERAS_HUMAHUACAENSIS = registerStatue("ellesmeroceras_humahuacaensis", "ellesmeroceras", 12, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> SPHENODISCUS_LOBATUS = registerStatue("sphenodiscus_lobatus", "sphenodiscus", 7, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MARIELLA_OEHLERTI = registerStatue("mariella_oehlerti", "mariella", 8, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> OLUGINA_BONDARENKOAE = registerStatue("olugina_bondarenkoae", "olugina", 8, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> VAVELIKSIA_VELIKANOVI = registerStatue("vaveliksia_velikanovi", "vaveliksia", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> FEDOMIA_MIKHAILI = registerStatue("fedomia_mikhaili", "fedomia", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> PARAWOCKLUMERIA_PARADOXA = registerStatue("parawocklumeria_paradoxa", "parawocklumeria", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> ANFESTA_STANKOVSKII = registerStatue("anfesta_stankovskii", "anfesta", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> HALLIDAYA_BRUERI = registerStatue("hallidaya_brueri", "hallidaya", 9, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> ALBUMARES_BRUNSAE = registerStatue("albumares_brunsae", "albumares", 8, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> ASKEPASMA_TODDENSE = registerStatue("askepasma_toddense", "askepasma", 6, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> TRIBRACHIDIUM_HERALDICUM = registerStatue("tribrachidium_heraldicum", "tribrachidium", 7, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> TRIBRACHIDIUM_GEHLINGI = registerStatue("tribrachidium_gehlingi", "tribrachidium", 8, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> WAPTIA_FIELDENSIS = registerStatue("waptia_fieldensis", "waptia", 8, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> INOCERAMUS_STENSTRUPI = registerStatue("inoceramus_stenstrupi", "inoceramus", 7, true, MoldSize.MEDIUM);
+    public static final RegistryObject<StatueBlock> CRYOLOPHOSAURUS_ELLIOTI = registerStatue("cryolophosaurus_ellioti", "cryolophosaurus", 8, true, MoldSize.LARGE);
+    public static final RegistryObject<StatueBlock> PRAVITOCERAS_SIGMOIDALE = registerStatue("pravitoceras_sigmoidale", "pravitoceras", 4, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> HAMULINA_ASTIERIANA = registerStatue("hamulina_astieriana", "hamulina", 4, true, MoldSize.SMALL);
+    public static final RegistryObject<StatueBlock> MOUTONICERAS_NODOSUM = registerStatue("moutoniceras_nodosum", "moutoniceras", 4, true, MoldSize.SMALL);
 
 
 

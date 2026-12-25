@@ -4,7 +4,7 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "tpap:cladocylus_gardneri" }
+        { "type": "minecraft:item", "name": "tpap:fedomia_mikhaili" }
       ],
       "conditions": [
         { "condition": "minecraft:survives_explosion" }

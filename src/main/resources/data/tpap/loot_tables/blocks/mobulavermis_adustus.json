@@ -4,7 +4,7 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "tpap:irritator_challengeri" }
+        { "type": "minecraft:item", "name": "tpap:mobulavermis_adustus" }
       ],
       "conditions": [
         { "condition": "minecraft:survives_explosion" }

@@ -4,7 +4,7 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "tpap:bison_latifrons" }
+        { "type": "minecraft:item", "name": "tpap:fallotaspis_longa" }
       ],
       "conditions": [
         { "condition": "minecraft:survives_explosion" }

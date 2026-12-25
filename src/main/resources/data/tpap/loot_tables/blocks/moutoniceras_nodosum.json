@@ -4,7 +4,7 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "tpap:stupendemys_geographica_female" }
+        { "type": "minecraft:item", "name": "tpap:moutoniceras_nodosum" }
       ],
       "conditions": [
         { "condition": "minecraft:survives_explosion" }

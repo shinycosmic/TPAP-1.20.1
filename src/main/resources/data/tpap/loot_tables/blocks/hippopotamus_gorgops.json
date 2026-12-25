@@ -4,7 +4,7 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "tpap:alierasaurus_ronchii" }
+        { "type": "minecraft:item", "name": "tpap:hippopotamus_gorgops" }
       ],
       "conditions": [
         { "condition": "minecraft:survives_explosion" }
