@@ -1,0 +1,86 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"pose0": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"position": {
+						"vector": [0, 0, 2]
+					},
+					"scale": {
+						"vector": [0.7, 0.7, 0.7]
+					}
+				}
+			}
+		},
+		"pose2": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"rotation": {
+						"vector": [0, -220, 0]
+					},
+					"position": {
+						"vector": [3, -0.375, 2]
+					},
+					"scale": {
+						"vector": [0.66, 0.66, 0.66]
+					}
+				},
+				"leftvalve": {
+					"rotation": {
+						"vector": [0, 0, -5]
+					}
+				},
+				"rightvalve": {
+					"rotation": {
+						"vector": [0, 0, 5]
+					}
+				}
+			}
+		},
+		"pose1": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"rotation": {
+						"vector": [3.3584, 37.4494, 3.4648]
+					},
+					"position": {
+						"vector": [1, -0.325, 2]
+					},
+					"scale": {
+						"vector": [0.7, 0.7, 0.7]
+					}
+				}
+			}
+		},
+		"pose3": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"rotation": {
+						"vector": [172.0735, -44.4585, -170.5241]
+					},
+					"position": {
+						"vector": [-3.775, -0.35, 2]
+					},
+					"scale": {
+						"vector": [0.7, 0.7, 0.7]
+					}
+				},
+				"leftvalve": {
+					"rotation": {
+						"vector": [0, 0, -3]
+					}
+				},
+				"rightvalve": {
+					"rotation": {
+						"vector": [0, 0, 3]
+					}
+				}
+			}
+		}
+	}
+}

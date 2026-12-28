@@ -1,0 +1,83 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"pose0": {
+			"loop": true,
+			"bones": {
+				"main": {
+					"scale": {
+						"vector": [0.15, 0.15, 0.15]
+					}
+				}
+			}
+		},
+		"pose1": {
+			"loop": true,
+			"bones": {
+				"main": {
+					"scale": {
+						"vector": [0.25, 0.25, 0.25]
+					}
+				}
+			}
+		},
+		"pose2": {
+			"loop": true,
+			"bones": {
+				"main": {
+					"scale": {
+						"vector": [0.4, 0.4, 0.4]
+					}
+				}
+			}
+		},
+		"pose3": {
+			"loop": true,
+			"bones": {
+				"main": {
+					"rotation": {
+						"vector": [0, -37, 0]
+					},
+					"position": {
+						"vector": [-5.3, 0, 4.4]
+					},
+					"scale": {
+						"vector": [0.15, 0.15, 0.15]
+					}
+				}
+			}
+		},
+		"pose4": {
+			"loop": true,
+			"bones": {
+				"main": {
+					"rotation": {
+						"vector": [0, -46, 0]
+					},
+					"position": {
+						"vector": [-4.9, 0, 3.9]
+					},
+					"scale": {
+						"vector": [0.25, 0.25, 0.25]
+					}
+				}
+			}
+		},
+		"pose5": {
+			"loop": true,
+			"bones": {
+				"main": {
+					"rotation": {
+						"vector": [0, 68, 0]
+					},
+					"position": {
+						"vector": [-4.1, 0, 3.6]
+					},
+					"scale": {
+						"vector": [0.4, 0.4, 0.4]
+					}
+				}
+			}
+		}
+	}
+}

@@ -4,7 +4,7 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "tpap:allodesmus_demerei" }
+        { "type": "minecraft:item", "name": "tpap:omnidens_amplus" }
       ],
       "conditions": [
         { "condition": "minecraft:survives_explosion" }

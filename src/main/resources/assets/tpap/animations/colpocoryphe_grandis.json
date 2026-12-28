@@ -1,0 +1,147 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"pose0": {
+			"loop": true,
+			"bones": {
+				"main": {
+					"position": {
+						"vector": [0, -1.25, 2]
+					},
+					"scale": {
+						"vector": [0.3, 0.3, 0.3]
+					}
+				}
+			}
+		},
+		"pose1": {
+			"loop": true,
+			"bones": {
+				"thorax": {
+					"rotation": {
+						"vector": [0, -1.5, 0]
+					}
+				},
+				"bone2": {
+					"rotation": {
+						"vector": [0, -5.5, 0]
+					}
+				},
+				"bone3": {
+					"rotation": {
+						"vector": [0, -0.75, 0]
+					}
+				},
+				"pgyidium": {
+					"rotation": {
+						"vector": [0, -8.75, 0]
+					}
+				},
+				"main": {
+					"rotation": {
+						"vector": [0, 14.5, 0]
+					},
+					"position": {
+						"vector": [3.775, -1.25, 0.45]
+					},
+					"scale": {
+						"vector": [0.3, 0.3, 0.3]
+					}
+				}
+			}
+		},
+		"pose2": {
+			"loop": true,
+			"bones": {
+				"thorax": {
+					"rotation": {
+						"vector": [0, 2.75, 0]
+					}
+				},
+				"bone2": {
+					"rotation": {
+						"vector": [0, 5.75, 0]
+					}
+				},
+				"bone3": {
+					"rotation": {
+						"vector": [0, 11.25, 0]
+					}
+				},
+				"pgyidium": {
+					"rotation": {
+						"vector": [0, 6.75, 0]
+					}
+				},
+				"main": {
+					"rotation": {
+						"vector": [0, -9.75, 0]
+					},
+					"position": {
+						"vector": [-4, -1.25, 2]
+					},
+					"scale": {
+						"vector": [0.3, 0.3, 0.3]
+					}
+				}
+			}
+		},
+		"pose3": {
+			"loop": true,
+			"bones": {
+				"rightcephalonleg1": {
+					"rotation": {
+						"vector": [9.5, 0, 0]
+					}
+				},
+				"cephalon": {
+					"rotation": {
+						"vector": [-11.5, 0, 0]
+					}
+				},
+				"rightantennae": {
+					"rotation": {
+						"vector": [-7.75, 0, 0]
+					}
+				},
+				"leftantennae": {
+					"rotation": {
+						"vector": [-14.5, 0, 0]
+					}
+				},
+				"leftcephalonleg2": {
+					"rotation": {
+						"vector": [4.5, 0, 0]
+					}
+				},
+				"main": {
+					"rotation": {
+						"vector": [0, -11.75, 0]
+					},
+					"position": {
+						"vector": [5, -1.25, 1.1]
+					},
+					"scale": {
+						"vector": [0.3, 0.3, 0.3]
+					}
+				}
+			}
+		},
+		"pose4": {
+			"loop": true,
+			"bones": {
+				"main": {
+					"rotation": {
+						"vector": [-90, 0, 0]
+					},
+					"position": {
+						"vector": [0, 8.75, -4.45]
+					},
+					"scale": {
+						"vector": [0.3, 0.3, 0.3]
+					}
+				}
+			}
+		}
+	}
+}

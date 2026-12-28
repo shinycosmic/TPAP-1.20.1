@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    " DS",
+    " CB"
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:logs"
+    },
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "S": {
+      "item": "minecraft:blast_furnace"
+    },
+    "B": {
+      "tag": "minecraft:fences"
+    },
+    "D": {
+      "item": "minecraft:crafting_table"
+    }
+  },
+  "result": {
+    "item": "tpap:sculptors_station"
+  }
+}

@@ -147,8 +147,14 @@
 					}
 				},
 				"leftWingMembrane5": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					},
+					"position": {
+						"vector": [0, 1.2, 1.8]
+					},
 					"scale": {
-						"vector": [1, 1, 0.1]
+						"vector": [1, 0.92, 0.1]
 					}
 				},
 				"leftWingMembrane6": {
@@ -230,8 +236,11 @@
 					}
 				},
 				"rightWingMembrane5": {
+					"position": {
+						"vector": [0.425, 0, 2.1]
+					},
 					"scale": {
-						"vector": [1, 1, 0.1]
+						"vector": [1, 0.83, 0.1]
 					}
 				},
 				"Head": {
@@ -376,6 +385,9 @@
 					}
 				},
 				"leftWingMembrane5": {
+					"position": {
+						"vector": [-0.3, 0, 1.2]
+					},
 					"scale": {
 						"vector": [1, 1, 0.1]
 					}
@@ -449,6 +461,9 @@
 					}
 				},
 				"rightWingMembrane5": {
+					"position": {
+						"vector": [0, 0, 2.6]
+					},
 					"scale": {
 						"vector": [1, 1, 0.1]
 					}
@@ -546,6 +561,9 @@
 					}
 				},
 				"leftWingMembrane5": {
+					"position": {
+						"vector": [0, 0, 1.2]
+					},
 					"scale": {
 						"vector": [1, 1, 0.1]
 					}
@@ -609,6 +627,9 @@
 					}
 				},
 				"rightWingMembrane5": {
+					"position": {
+						"vector": [0, 0, 2]
+					},
 					"scale": {
 						"vector": [1, 1, 0.1]
 					}

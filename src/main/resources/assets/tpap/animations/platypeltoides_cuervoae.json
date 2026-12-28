@@ -1,0 +1,184 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"pose0": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"position": {
+						"vector": [0, 0, 1]
+					},
+					"scale": {
+						"vector": [0.45, 0.45, 0.45]
+					}
+				}
+			}
+		},
+		"pose1": {
+			"loop": true,
+			"bones": {
+				"bone2": {
+					"rotation": {
+						"vector": [0, 8.25, 0]
+					}
+				},
+				"pgyidium": {
+					"rotation": {
+						"vector": [0, 4.25, 0]
+					}
+				},
+				"rightcephalonleg1": {
+					"rotation": {
+						"vector": [0.1378, -5.2483, -1.5064]
+					}
+				},
+				"rightcephalonleg2": {
+					"rotation": {
+						"vector": [0, -4.25, 0]
+					}
+				},
+				"rightthoraxleg2": {
+					"rotation": {
+						"vector": [0, 10, 0]
+					}
+				},
+				"cephalon": {
+					"rotation": {
+						"vector": [4.5, 0, 0]
+					}
+				},
+				"rightantennae": {
+					"rotation": {
+						"vector": [0, -20.5, 0]
+					}
+				},
+				"leftantennae": {
+					"rotation": {
+						"vector": [0, -14.75, 0]
+					}
+				},
+				"leftcephalonleg1": {
+					"rotation": {
+						"vector": [0, 4.25, 0]
+					}
+				},
+				"leftcephalonleg2": {
+					"rotation": {
+						"vector": [0, 4, 0]
+					}
+				},
+				"leftthoraxleg2": {
+					"rotation": {
+						"vector": [0, -9, 0]
+					}
+				},
+				"leftthoraxleg3": {
+					"rotation": {
+						"vector": [0, -13.5, 0]
+					}
+				},
+				"root": {
+					"rotation": {
+						"vector": [0, 3.5, 0]
+					},
+					"position": {
+						"vector": [0, 0, 1]
+					},
+					"scale": {
+						"vector": [0.45, 0.45, 0.45]
+					}
+				}
+			}
+		},
+		"pose2": {
+			"loop": true,
+			"bones": {
+				"thorax": {
+					"rotation": {
+						"vector": [0, -0.25, 0]
+					}
+				},
+				"bone2": {
+					"rotation": {
+						"vector": [0, -8.25, 0]
+					}
+				},
+				"pgyidium": {
+					"rotation": {
+						"vector": [0, -16.75, 0]
+					}
+				},
+				"cephalon": {
+					"rotation": {
+						"vector": [0, 9.5, 0]
+					}
+				},
+				"leftantennae": {
+					"rotation": {
+						"vector": [-4.5, 0, 0]
+					}
+				},
+				"root": {
+					"rotation": {
+						"vector": [0, 40.5, 0]
+					},
+					"position": {
+						"vector": [2.95, 0, 0.8]
+					},
+					"scale": {
+						"vector": [0.45, 0.45, 0.45]
+					}
+				}
+			}
+		},
+		"pose3": {
+			"loop": true,
+			"bones": {
+				"thorax": {
+					"rotation": {
+						"vector": [0, -2.5, 0]
+					}
+				},
+				"bone2": {
+					"rotation": {
+						"vector": [0, 7, 0]
+					}
+				},
+				"pgyidium": {
+					"rotation": {
+						"vector": [0, 8, 0]
+					}
+				},
+				"cephalon": {
+					"rotation": {
+						"vector": [0, -10.5, 0]
+					}
+				},
+				"root": {
+					"position": {
+						"vector": [-3.75, 0, 0.9]
+					},
+					"scale": {
+						"vector": [0.45, 0.45, 0.45]
+					}
+				}
+			}
+		},
+		"pose4": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"rotation": {
+						"vector": [-90, 0, 0]
+					},
+					"position": {
+						"vector": [0, 9.05, -8]
+					},
+					"scale": {
+						"vector": [0.45, 0.45, 0.45]
+					}
+				}
+			}
+		}
+	}
+}

@@ -4,7 +4,7 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "tpap:arctodus_simus" }
+        { "type": "minecraft:item", "name": "tpap:aquilolamna_milarce" }
       ],
       "conditions": [
         { "condition": "minecraft:survives_explosion" }

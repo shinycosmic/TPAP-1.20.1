@@ -3,24 +3,25 @@
 	"minecraft:geometry": [
 		{
 			"description": {
-				"identifier": "geometry.tpapDactylioceras",
-				"texture_width": 82,
-				"texture_height": 82,
+				"identifier": "geometry.unknown",
+				"texture_width": 128,
+				"texture_height": 128,
 				"visible_bounds_width": 3,
 				"visible_bounds_height": 2.5,
 				"visible_bounds_offset": [0, 0.75, 0]
 			},
 			"bones": [
 				{
+					"name": "all",
+					"pivot": [1, 3.12612, -2.38268]
+				},
+				{
 					"name": "poles",
+					"parent": "all",
 					"pivot": [-0.5, 0, 0.5],
 					"cubes": [
 						{"origin": [-0.5, 0, -0.5], "size": [1, 4, 1], "uv": [72, 1]}
 					]
-				},
-				{
-					"name": "all",
-					"pivot": [1, 3.12612, -2.38268]
 				},
 				{
 					"name": "root",
@@ -115,6 +116,7 @@
 					"name": "leftarm1",
 					"parent": "leftarms",
 					"pivot": [0.5, 6.14611, -8.70838],
+					"rotation": [2, 0, 0],
 					"cubes": [
 						{"origin": [0, 5.64611, -12.70838], "size": [1, 1, 4], "pivot": [0.5, 6.14611, -8.70838], "rotation": [20, 0, 0], "uv": [48, 57]}
 					]
@@ -139,6 +141,7 @@
 					"name": "leftarm2",
 					"parent": "leftarms",
 					"pivot": [1.6265, 5.96384, -8.58687],
+					"rotation": [-1.02207, -11.85585, 38.35029],
 					"cubes": [
 						{"origin": [1.1265, 5.46384, -12.58687], "size": [1, 1, 4], "pivot": [1.6265, 5.96384, -8.58687], "rotation": [20, 0, 0], "uv": [0, 58]}
 					]
@@ -163,6 +166,7 @@
 					"name": "leftarm3",
 					"parent": "leftarms",
 					"pivot": [1.8765, 4.98884, -8.21187],
+					"rotation": [-17.47112, -18.98856, 90.7205],
 					"cubes": [
 						{"origin": [1.3765, 4.48884, -12.21187], "size": [1, 1, 4], "pivot": [1.8765, 4.98884, -8.21187], "rotation": [20, 0, 0], "uv": [10, 58]}
 					]
@@ -187,6 +191,7 @@
 					"name": "leftarm4",
 					"parent": "leftarms",
 					"pivot": [1.8765, 4.08884, -7.86187],
+					"rotation": [-22.2174, -18.57293, 107.40231],
 					"cubes": [
 						{"origin": [1.3765, 3.58884, -11.86187], "size": [1, 1, 4], "pivot": [1.8765, 4.08884, -7.86187], "rotation": [20, 0, 0], "uv": [20, 58]}
 					]
@@ -211,6 +216,7 @@
 					"name": "leftarm5",
 					"parent": "leftarms",
 					"pivot": [1.6265, 3.48884, -7.61187],
+					"rotation": [-35.32436, -6.67489, 168.54425],
 					"cubes": [
 						{"origin": [1.1265, 2.98884, -11.61187], "size": [1, 1, 4], "pivot": [1.6265, 3.48884, -7.61187], "rotation": [20, 0, 0], "uv": [30, 58]}
 					]
@@ -240,6 +246,7 @@
 					"name": "rightarm1",
 					"parent": "rightarms",
 					"pivot": [-0.5, 6.14611, -8.70838],
+					"rotation": [2, 0, 0],
 					"cubes": [
 						{"origin": [-1, 5.64611, -12.70838], "size": [1, 1, 4], "pivot": [-0.5, 6.14611, -8.70838], "rotation": [20, 0, 0], "uv": [48, 57], "mirror": true}
 					]
@@ -264,6 +271,7 @@
 					"name": "rightarm2",
 					"parent": "rightarms",
 					"pivot": [-1.6265, 5.96384, -8.58687],
+					"rotation": [-1.02207, 11.85585, -38.35029],
 					"cubes": [
 						{"origin": [-2.1265, 5.46384, -12.58687], "size": [1, 1, 4], "pivot": [-1.6265, 5.96384, -8.58687], "rotation": [20, 0, 0], "uv": [0, 58], "mirror": true}
 					]
@@ -288,6 +296,7 @@
 					"name": "rightarm3",
 					"parent": "rightarms",
 					"pivot": [-1.8765, 4.98884, -8.21187],
+					"rotation": [-17.47112, 18.98856, -90.7205],
 					"cubes": [
 						{"origin": [-2.3765, 4.48884, -12.21187], "size": [1, 1, 4], "pivot": [-1.8765, 4.98884, -8.21187], "rotation": [20, 0, 0], "uv": [10, 58], "mirror": true}
 					]
@@ -312,6 +321,7 @@
 					"name": "rightarm4",
 					"parent": "rightarms",
 					"pivot": [-1.8765, 4.08884, -7.86187],
+					"rotation": [-22.2174, 18.57293, -107.40231],
 					"cubes": [
 						{"origin": [-2.3765, 3.58884, -11.86187], "size": [1, 1, 4], "pivot": [-1.8765, 4.08884, -7.86187], "rotation": [20, 0, 0], "uv": [20, 58], "mirror": true}
 					]
@@ -336,6 +346,7 @@
 					"name": "rightarm5",
 					"parent": "rightarms",
 					"pivot": [-1.6265, 3.48884, -7.61187],
+					"rotation": [-35.32436, 6.67489, -168.54425],
 					"cubes": [
 						{"origin": [-2.1265, 2.98884, -11.61187], "size": [1, 1, 4], "pivot": [-1.6265, 3.48884, -7.61187], "rotation": [20, 0, 0], "uv": [30, 58], "mirror": true}
 					]

@@ -1,0 +1,139 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"pose0": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"scale": {
+						"vector": [0.34, 0.34, 0.34]
+					}
+				},
+				"root2": {
+					"position": {
+						"vector": [1, 0, 0]
+					},
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"root3": {
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				}
+			}
+		},
+		"pose2": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"position": {
+						"vector": [0, 0, 2.6]
+					},
+					"scale": {
+						"vector": [0.34, 0.34, 0.34]
+					}
+				},
+				"root2": {
+					"rotation": {
+						"vector": [0, 75, 0]
+					},
+					"position": {
+						"vector": [0.2, 0, -1.9]
+					},
+					"scale": {
+						"vector": [0.29, 0.29, 0.29]
+					}
+				},
+				"root3": {
+					"rotation": {
+						"vector": [7.2279, -0.5674, -2.786]
+					},
+					"position": {
+						"vector": [6.4, 0, -3]
+					},
+					"scale": {
+						"vector": [0.26, 0.26, 0.26]
+					}
+				}
+			}
+		},
+		"pose3": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"position": {
+						"vector": [2, 0, -2]
+					},
+					"scale": {
+						"vector": [0.2, 0.2, 0.2]
+					}
+				},
+				"root2": {
+					"rotation": {
+						"vector": [0, -147, 0]
+					},
+					"position": {
+						"vector": [-7.21602, 0, -6.43576]
+					},
+					"scale": {
+						"vector": [0.2, 0.2, 0.2]
+					}
+				},
+				"sponge4": {
+					"position": {
+						"vector": [-1.97335, 0, -0.71824]
+					}
+				},
+				"sponge5": {
+					"position": {
+						"vector": [-0.40548, 0.12043, 2.33904]
+					}
+				},
+				"root3": {
+					"rotation": {
+						"vector": [0, 17, 0]
+					},
+					"position": {
+						"vector": [3.3, 0, -4.4]
+					},
+					"scale": {
+						"vector": [0.24, 0.24, 0.24]
+					}
+				},
+				"sponge9": {
+					"position": {
+						"vector": [-4.2, 0, -4.2]
+					}
+				}
+			}
+		},
+		"pose4": {
+			"loop": true,
+			"bones": {
+				"root": {
+					"position": {
+						"vector": [-3, 0, -4]
+					},
+					"scale": {
+						"vector": [0.34, 0.34, 0.34]
+					}
+				},
+				"root2": {
+					"position": {
+						"vector": [1, 0, 0]
+					},
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"root3": {
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}

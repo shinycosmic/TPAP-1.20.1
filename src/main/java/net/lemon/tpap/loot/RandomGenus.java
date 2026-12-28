@@ -66,6 +66,7 @@ public class RandomGenus extends LootItemConditionalFunction {
         }
         return switch (biggest) {
             case SMALL -> 8;
+            case PLANE -> 6;
             case MEDIUM -> 4;
             case LARGE -> 2;
             case HUGE -> 1;
